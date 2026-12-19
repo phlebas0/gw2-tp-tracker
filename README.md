@@ -1,7 +1,7 @@
 # gw2-tp-tracker
 
 A Guild Wars 2 addon for [Nexus](https://raidcore.gg/gw2/nexus) that tracks Trading Post transactions, realised profits, open orders, and trading history.
-Inspired by [Flipping Utilities](https://github.com/Flipping-Utilities/flipping-utilities)for Old School RuneScape, this project aims to bring comparable functionality to Guild Wars 2.
+Inspired by [Flipping Utilities](https://github.com/Flipping-Utilities/flipping-utilities) for Old School RuneScape, this project aims to bring comparable functionality to Guild Wars 2.
 
 ## How it works
 
