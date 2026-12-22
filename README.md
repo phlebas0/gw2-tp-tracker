@@ -40,4 +40,6 @@ Data can be exported to CSV. Transactions completed while offline are retrieved 
 ## Limitations
 
 - The GW2 API caches Trading Post data for five minutes, so tracking cannot be instantaneous.
-- Cancellation losses are estimated as the API does not explicitly report cancelled orders.
+- Losses from cancelled listings (ergo 'lost' listing fees) are estimated because cancellations are not directly exposed by the API.
+  - The extent to which this affects you depends on how you trade. I personally focus on high-volume, low-margin items and generally avoid items undergoing sudden price volatility. As a result, I very rarely need to relist an item. However, this limitation is likely to be more significant for those trading slower-moving, higher-value items, which may require more frequent relisting.
+  - The ideal, albeit inconvenient, approach is to force a refresh after cancelling a listing and before relisting the item. Given that the GW2 API caches Trading Post data for five minutes, a forced refresh may not immediately reflect the cancellation. You should therefore ensure that the cancellation has been registered by the app before relisting the item, allowing the associated lost listing fees to be accounted for.
