@@ -31,7 +31,7 @@ Response request(const std::string& path,const std::string& key,const std::atomi
     if(path.empty()||path[0]!='/')throw std::runtime_error("Invalid API path.");
     if(!key.empty() && (key.size()>256 || !std::all_of(key.begin(),key.end(),[](unsigned char c){return std::isalnum(c)||c=='-';})))
         throw std::runtime_error("Invalid API key format.");
-    Handle session(WinHttpOpen(L"TPTracker/0.2.1",WINHTTP_ACCESS_TYPE_DEFAULT_PROXY,WINHTTP_NO_PROXY_NAME,WINHTTP_NO_PROXY_BYPASS,0));
+    Handle session(WinHttpOpen(L"TPTracker/0.1.0",WINHTTP_ACCESS_TYPE_DEFAULT_PROXY,WINHTTP_NO_PROXY_NAME,WINHTTP_NO_PROXY_BYPASS,0));
     check(WinHttpSetTimeouts(session,4000,4000,4000,5000));
     Handle connection(WinHttpConnect(session,L"api.guildwars2.com",INTERNET_DEFAULT_HTTPS_PORT,0));
     std::wstring wpath(path.begin(),path.end());

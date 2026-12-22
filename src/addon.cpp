@@ -466,7 +466,7 @@ extern "C" __declspec(dllexport) AddonDefinition_t* GetAddonDef(){
     definition.Signature=static_cast<std::uint32_t>(-194236075);
     definition.APIVersion=NEXUS_API_VERSION;
     definition.Name="TP Tracker";
-    definition.Version.Major=0;definition.Version.Minor=2;definition.Version.Build=1;definition.Version.Revision=0;
+    definition.Version.Major=0;definition.Version.Minor=1;definition.Version.Build=0;definition.Version.Revision=0;
     definition.Author="TP Tracker contributors";
     definition.Description="Trading Post profit tracker";
     definition.Load=load;definition.Unload=unload;
